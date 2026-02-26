@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Это Временно — Лид-магнит</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #F3EFE6;
+            color: #001D51;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Manrope', sans-serif;
+            font-weight: 300;
+            letter-spacing: 0.02em;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-size: 2rem;
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            line-height: 1.3;
+            font-weight: 400;
+        }
+
+        h4 {
+            font-size: 1.125rem;
+            font-weight: 400;
+        }
+
+        p {
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                padding: 0 2rem;
+            }
+        }
+
+        /* Header */
+        header {
+            padding-top: 2rem;
+            padding-bottom: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 300;
+            font-family: 'Manrope', sans-serif;
+            color: #001D51;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://private-us-east-1.manuscdn.com/sessionFile/lIJ9GqCOCmEjkpNUpseORO/sandbox/CbdJBqMEUjuAkQQmIIiyvZ-img-1_1772113938000_na1fn_aGVyby1iYWNrZ3JvdW5k.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbElKOUdxQ09DbUVqa3BOVXBzZU9STy9zYW5kYm94L0NiZEpCcU1FVWp1QWtRUW1JSWl5dlotaW1nLTFfMTc3MjExMzkzODAwMF9uYTFmbl9hR1Z5YnkxaVlXTnJaM0p2ZFc1ay5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=vmJAQ1eGgR8dYcaJgV2SLV7fC8wUbgsSTrfNubVidoMNOB9DMA4dn7C72Q4sFjjYL6lpJcMm98e8c9Va5gbHUsILAkqSV28kkn8a1qDwtS~phuECvAxuveNjZvFZGYnm2SvU6UYrb07EFJ2wh6qK8pO48MLywd9u012z332T~o8-Q8~kEzkihKXdzvQORdxpNbuXHnAhafgJdJHQHP~X79WKrdRKliqsfeAtANHrZWHi1NWuYl8-Yea1P2QgI87T6cD2Q7TneMrD1EapMjkiVLsnN-SEgbwaRV2WGTEPwcUoxuhLqaqAmhKlBZHItq19SJUUIx22~fROzxOkzWJRhQ__');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.4;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .hero-text h1 {
+            color: #001D51;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.125rem;
+            color: #001D51;
+            max-width: 28rem;
+        }
+
+        .hero-text .description {
+            font-size: 1rem;
+            color: #001D51;
+            opacity: 0.8;
+            max-width: 28rem;
+        }
+
+        .hero-visual {
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-visual {
+                display: flex;
+            }
+        }
+
+        .wave-svg {
+            width: 100%;
+            height: 24rem;
+        }
+
+        /* Divider */
+        .wave-divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #91A8D0, transparent);
+            margin: 3rem 0;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: #001D51;
+        }
+
+        .section-content {
+            max-width: 42rem;
+        }
+
+        .section-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.125rem;
+        }
+
+        /* Benefits Grid */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .benefits-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .benefit-card {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .benefit-icon {
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            background-color: #91A8D0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .benefit-icon svg {
+            width: 1.5rem;
+            height: 1.5rem;
+            color: #001D51;
+            stroke-width: 1.5;
+        }
+
+        .benefit-card h3 {
+            color: #001D51;
+        }
+
+        .benefit-card p {
+            font-size: 1rem;
+            color: #001D51;
+            opacity: 0.8;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            max-width: 42rem;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #E8E3D9;
+            border-radius: 0.5rem;
+            background-color: white;
+            color: #001D51;
+            font-weight: 300;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-input::placeholder {
+            color: #91A8D0;
+        }
+
+        .form-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #91A8D0;
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 0.75rem 2rem;
+            background-color: #001D51;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #91A8D0;
+            color: #001D51;
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: 0.875rem;
+            color: #001D51;
+            opacity: 0.7;
+            margin-top: 1rem;
+        }
+
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .success-icon {
+            width: 4rem;
+            height: 4rem;
+            border-radius: 50%;
+            background-color: #91A8D0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+
+        .success-icon svg {
+            width: 2rem;
+            height: 2rem;
+            color: #001D51;
+            stroke-width: 2;
+        }
+
+        .success-message h3 {
+            font-size: 1.5rem;
+            color: #001D51;
+            margin-bottom: 1rem;
+        }
+
+        .success-message p {
+            font-size: 1.125rem;
+            color: #001D51;
+            opacity: 0.8;
+            margin-bottom: 2rem;
+        }
+
+        .btn-secondary {
+            color: #91A8D0;
+            background: none;
+            border: none;
+            font-weight: 500;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            color: #001D51;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid #E8E3D9;
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .footer-section h4 {
+            color: #001D51;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p {
+            font-size: 0.875rem;
+            color: #001D51;
+            opacity: 0.7;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .footer-links a {
+            font-size: 0.875rem;
+            color: #91A8D0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 300;
+        }
+
+        .footer-links a:hover {
+            color: #001D51;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #E8E3D9;
+            padding-top: 2rem;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-size: 1rem;
+            color: #001D51;
+            font-style: italic;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            section {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">Это Временно</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left Column - Text -->
+                    <div class="hero-text">
+                        <h1>10 сигналов выгорания у студента</h1>
+                        <p class="subtitle">Мини-гайд от проекта «Это Временно»</p>
+                        <p class="description">Узнай, что делать, если чувствуешь выгорание. Это нормально, это временно.</p>
+                    </div>
+
+                    <!-- Right Column - Visual -->
+                    <div class="hero-visual">
+                        <svg class="wave-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M 50 200 Q 100 150, 150 200 T 250 200 T 350 200" stroke="#91A8D0" stroke-width="2" fill="none" opacity="0.6"/>
+                            <path d="M 50 240 Q 100 190, 150 240 T 250 240 T 350 240" stroke="#91A8D0" stroke-width="1.5" fill="none" opacity="0.4"/>
+                            <path d="M 50 160 Q 100 110, 150 160 T 250 160 T 350 160" stroke="#001D51" stroke-width="1" fill="none" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="container">
+        <div class="wave-divider"></div>
+    </div>
+
+    <!-- Problem Section -->
+    <section>
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-title">Выгорание — это не слабость</h2>
+                <p>Если ты студент и чувствуешь постоянную усталость, потерю мотивации или тревогу — ты не один. Выгорание среди студентов — это реальное явление, которое нужно понимать и с которым можно справиться.</p>
+                <p>Этот гайд поможет тебе узнать, какие признаки указывают на выгорание, и что можно сделать прямо сейчас.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="container">
+        <div class="wave-divider"></div>
+    </div>
+
+    <!-- Benefits Section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Что ты получишь</h2>
+            <div class="benefits-grid">
+                <!-- Benefit 1 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3>10 признаков выгорания</h3>
+                    <p>Узнай, на какие сигналы твоего тела нужно обратить внимание</p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3>Практические советы</h3>
+                    <p>Конкретные действия, которые можно сделать прямо сейчас</p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Поддержка и понимание</h3>
+                    <p>Знай, что ты не один в этом, и это временно</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="container">
+        <div class="wave-divider"></div>
+    </div>
+
+    <!-- CTA Section -->
+    <section>
+        <div class="container">
+            <div class="cta-section">
+                <h2>Получи гайд прямо сейчас</h2>
+                
+                <form id="subscribeForm" class="form-group">
+                    <input type="text" id="nameInput" placeholder="Твое имя" class="form-input" required>
+                    <input type="email" id="emailInput" placeholder="Твой email" class="form-input" required>
+                    <button type="submit" id="submitBtn" class="btn-primary">Получить гайд</button>
+                    <p class="form-note">Мы не будем спамить. Только полезный контент.</p>
+                </form>
+
+                <div id="successMessage" class="success-message">
+                    <div class="success-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                        </svg>
+                    </div>
+                    <h3>Спасибо!</h3>
+                    <p>Проверь свой email. Гайд уже в пути.</p>
+                    <button class="btn-secondary" onclick="resetForm()">Подписать еще кого-то</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Это Временно</h4>
+                    <p>Подкаст и журнал о ментальном здоровье студентов</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Следи за нами</h4>
+                    <div class="footer-links">
+                        <a href="#">Telegram</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>hello@etovremennno.ru</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Ты не обязан справляться идеально. Это временно.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById('subscribeForm');
+        const nameInput = document.getElementById('nameInput');
+        const emailInput = document.getElementById('emailInput');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Disable button and show loading state
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Отправляем...';
+            
+            // Simulate form submission
+            setTimeout(() => {
+                // Hide form and show success message
+                form.style.display = 'none';
+                successMessage.classList.add('show');
+            }, 1000);
+        });
+
+        function resetForm() {
+            form.style.display = 'flex';
+            successMessage.classList.remove('show');
+            nameInput.value = '';
+            emailInput.value = '';
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Получить гайд';
+        }
+    </script>
+</body>
+</html>
